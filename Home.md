@@ -25,8 +25,8 @@ This project is a hands-on portfolio of my progress and growth</p>
 3. Run
 
 # Contributing
-1. username
-2. username
+1. username cat 
+2. username cat
 3. username
 
 
