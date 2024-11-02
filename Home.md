@@ -13,7 +13,7 @@
 <a href="#license">License</a><br>
 
 # Installation
-1. Download<br>
+1. 1: Clone the Repository<br>
 2. Install<br>
 3. Run
 
@@ -34,5 +34,12 @@
 3. Run
 
 # License
-1. Apache 2.0
-2. Read more [**here**](https:www.apache.org)
+1. PixelLogic License InformatioN
+<P>PixelLogic is licensed under the GNU General Public License v3.0 (GPL-3.0). This license allows users to run, study, share, and modify the software. Here are some key points regarding the GPL-3.0:</P>
+<P>Terms of the GNU General Public License v3.0
+Freedom to Use: You can use the software for any purpose.
+Freedom to Study and Modify: You can study how the program works, and change it to make it do what you wish. Access to the source code is a precondition for this.
+Freedom to Distribute Copies: You can redistribute copies of the original program to help others.
+Freedom to Distribute Modified Versions: You can distribute copies of your modified versions to others. By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.</P>
+
+2. Read more [**here**]{https://www.gnu.org/licenses/gpl-3.0.en.html}
