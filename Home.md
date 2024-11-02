@@ -29,6 +29,31 @@
 
 
 # Credits
+**Acknowledgments and Contributors to PixelLogic**
+<p>The development of **PixelLogic** has been a collaborative effort, and we would like to thank everyone who contributed their time, skills, and creativity. This section recognizes those who made the project possible.</p>
+<p>#### Project Lead
+- **[PixelLogic]** – Founder, Lead Developer, and Project Maintainer.</p>
+<p>#### Core Contributors
+– Contributions in feature development and code review.
+- Key work on UI/UX design and mobile optimization.</p>
+<p>#### Special Thanks
+- **Community Members** – A huge thank you to all users and developers who reported issues, provided feedback, or contributed ideas to improve the project.
+- **Open-Source Libraries** – PixelLogic is built using various open-source tools and frameworks that have greatly enhanced its functionality:
+  - [Library 1](https://link-to-library.com) – Used for [feature/functionality].
+  - [Library 2](https://link-to-library.com) – Integral to [feature/functionality].
+</p>
+<p>#### Tools and Resources
+- **Visual Studio** – The primary IDE used for developing and debugging the PixelLogic application. [Learn more about Visual Studio](https://visualstudio.microsoft.com/).
+- **Node.js** – The runtime environment utilized for building the application. [Node.js Official Site](https://nodejs.org/).
+- **React** – A JavaScript library for building user interfaces, which powers the web application. [React Documentation](https://reactjs.org/).
+- **GitHub** – The platform used for version control and collaboration on the PixelLogic project. [GitHub](https://github.com/).</p>
+<p
+#### Resources and Inspiration
+- We’re grateful for the inspiration and guidance from the open-source community, along with resources like 
+[**Documentation Resource**]{https://link-to-inspiration.com}
+
+**PixelLogic** would not be possible without the dedication of each contributor. Thank you for being a part of this journey!></p>
+
 1. Download<br>
 2. Install<br>
 3. Run
