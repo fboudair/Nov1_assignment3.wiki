@@ -88,61 +88,9 @@ npm run ios       # For iOS devices
 3. Run
 
 # Contributing 🤝
-<p>Guidelines for Contributing to PixelLogic</p>
-<p>We’re excited that you’re interested in contributing to PixelLogic! Contributions are essential for continuous improvement, and your input helps make this project more robust and versatile. Here’s everything you need to get started.</p>
-
-1. How to Contribute
-
-<p>We welcome various forms of contributions, including:
-
-Bug Fixes: Identify and fix issues within the codebase.
-Feature Enhancements: Introduce new features or improve existing ones.
-Documentation: Improve readability, accuracy, or add missing documentation.
-Tests: Increase test coverage by adding unit or integration tests.</p>
-
-2. Getting Started
-
-<>Before you start contributing, please follow these initial steps:
-
-    1. Fork the Repository:
-        Go to the PixelLogic GitHub repository and click Fork.
-
-    2. Clone the Forked Repository:
-
-In your terminal, run:
-
-3. Code Style and Quality
-To maintain consistency, please adhere to the following:
-
-Coding Standards: Follow 
-The project’s code style and naming conventions.
-Comments and Documentation: Document complex logic and use comments where necessary.
-Testing: Run the test suite before submitting to ensure new code does not break existing functionality.
-
-4. Making a Pull Request
-    1. Commit Changes:
-After making changes, commit them with clear and concise messages:
-git add .
-git commit -m "Description of changes"
-
-    2. Push to Your Branch:
-Push the branch to your fork:
-git push origin feature-or-bugfix-description
-
-    3.Open a Pull Request
-Go to the PixelLogic repository on GitHub.
-Click New Pull Request and select your branch.
-Provide a descriptive title and summary of the changes.  
-
-5. Review Process
-    Your pull request will be reviewed by the maintainers.
-    Please be open to feedback, as there may be requests for modifications or improvements.
-    Once approved, your contribution will be merged into the main branch.
-
-6. Code of Conduct
-We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
-
-Thank you for your interest in improving PixelLogic! We appreciate all contributions and are here to help you with any questions.
+1. Download
+2. Install
+3. Run
 
 # Credits 👥
 **Acknowledgments and Contributors to PixelLogic**
