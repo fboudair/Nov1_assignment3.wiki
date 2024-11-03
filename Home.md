@@ -5,7 +5,7 @@
 <p>Welcome to PixelLogic, the knowledge hub for developers focused on building seamless, responsive, and user-centric applications for web and mobile platforms. This wiki serves as a comprehensive guide, from foundational concepts to advanced techniques, in crafting digital experiences that blend design and functionality. Here, you’ll find resources, best practices, and insights to support every phase of development—from planning and coding to deployment and maintenance</p>
 <p>Explore the pages for detailed tutorials, project roadmaps, and contributions that drive the PixelLogic community forward in creating impactful digital solutions.</p>
 
-# Table of Contents 
+# Table of Contents 📚
 <a href="#installation">Installation</a><br>
 <a href="#usage">Usage</a><br>
 <a href="#contributing">Contributing</a><br>
