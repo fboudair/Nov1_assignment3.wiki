@@ -26,11 +26,13 @@ Mobile Development SDKs (if applicable): For mobile development, set up either t
 Step 1: Clone the Repository
 1. Open your terminal or command prompt.
 2. Run the following command to clone the repository<br>
+
     bash
 
-Copy code git clone https://github.com/fboudair.github.io/wiki/PixelLogic.git
+Copy code git clonehttps://github.com/fboudair/Nov1_assignment3.wiki.git /PixelLogic.git
 
 3. Navigate into the project directory<br>
+
     bash
 
 Copy code
@@ -59,7 +61,6 @@ Step 3: Environment Configuration
 1. Set up environment variables if required by creating a .env file in the root directory. Here’s an example template:
 
     bash
-
 
 Copy code
 
@@ -91,7 +92,9 @@ After setting up PixelLogic, you’re ready to dive into the core functionality 
 For Web Development
 Start the Development Server:
 In your terminal, navigate to the project directory and run:
-bash
+
+    bash
+
 Copy code
 npm start
 This command starts a local development server. By default, it should be accessible at http://localhost:3000.
@@ -101,7 +104,9 @@ You should see the PixelLogic homepage, where you can interact with the app’s 
 For Mobile Development
 Run on Emulator or Physical Device:
 Android: Connect an Android device or start an emulator, then run:
-bash
+
+    bash
+    
 Copy code
 npm run android
 iOS (on Mac): Start an iOS simulator or connect an iPhone, then run:
@@ -160,7 +165,7 @@ Clone the Forked Repository:
 In your terminal, run:
 bash
 Copy code
-git clone https://github.com/fboudair.github.io/wiki/PixelLogic.git
+git clone https://github.com/fboudair/Nov1_assignment3.wiki.git/PixelLogic.git
 Navigate to the project directory:
 bash
 Copy code
