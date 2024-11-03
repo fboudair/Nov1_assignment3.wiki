@@ -110,7 +110,7 @@ Tests: Increase test coverage by adding unit or integration tests.</p>
     2. Clone the Forked Repository:
 
 In your terminal, run:
-git clone https://github.com/your-username/PixelLogic.git
+git clone https://github.com/fboudair.github.io/PixelLogic.git
 
 bash
 
