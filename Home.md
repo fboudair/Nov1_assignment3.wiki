@@ -88,8 +88,8 @@ npm run ios       # For iOS devices
 3. Run
 
 # Contributing 🤝
-1. Download
-2. Install
+1. Download<br>
+2. Install<br>
 3. Run
 
 # Credits 👥
