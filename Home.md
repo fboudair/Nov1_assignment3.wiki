@@ -87,13 +87,13 @@ npm run ios       # For iOS devices
 2. Install<br>
 3. Run
 
-# Contributing
+# Contributing 🤝
 1. username cat 
 2. username cat
 3. username
 
 
-# Credits
+# Credits 👥
 **Acknowledgments and Contributors to PixelLogic**
 <p>The development of PixelLogic has been a collaborative effort, and we would like to thank everyone who contributed their time, skills, and creativity. This section recognizes those who made the project possible.</p>
 <p>Project Lead
@@ -120,7 +120,7 @@ Resources and Inspiration
 
 PixelLogic would not be possible without the dedication of each contributor. Thank you for being a part of this journey!></p>
 
-# License
+# License📜 
 1. PixelLogic License InformatioN
 <P>PixelLogic is licensed under the GNU General Public License v3.0 (GPL-3.0). This license allows users to run, study, share, and modify the software. Here are some key points regarding the GPL-3.0:</P>
 <P>Terms of the GNU General Public License v3.0
