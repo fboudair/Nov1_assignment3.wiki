@@ -12,7 +12,7 @@
 <a href="#credits">Credits</a><br>
 <a href="#license">License</a><br>
 
-# Installation
+# Installation🔧
 1. 1: Clone the Repository<br>
 2. Install<br>
 3. Run
