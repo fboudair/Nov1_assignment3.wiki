@@ -1,6 +1,6 @@
 # PixelLogic
 
-## Description:
+## Description: 📝
 <p>PixelLogic: Crafting Digital Experiences for the Web and Mobile</p>
 <p>Welcome to PixelLogic, the knowledge hub for developers focused on building seamless, responsive, and user-centric applications for web and mobile platforms. This wiki serves as a comprehensive guide, from foundational concepts to advanced techniques, in crafting digital experiences that blend design and functionality. Here, you’ll find resources, best practices, and insights to support every phase of development—from planning and coding to deployment and maintenance</p>
 <p>Explore the pages for detailed tutorials, project roadmaps, and contributions that drive the PixelLogic community forward in creating impactful digital solutions.</p>
