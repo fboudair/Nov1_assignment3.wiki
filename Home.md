@@ -231,15 +231,23 @@ Thank you for your interest in improving PixelLogic! We appreciate all contribut
 <p>Special Thanks
 - Community Members – A huge thank you to all users and developers who reported issues, provided feedback, or contributed ideas to improve the project.
 - Open-Source Libraries – PixelLogic is built using various open-source tools and frameworks that have greatly enhanced its functionality:
+
   - [Library 1](https://link-to-library.com) – Used for [feature/functionality].
+
   - [Library 2](https://link-to-library.com) – Integral to [feature/functionality].
 </p>
 
 <p>Tools and Resources
-- Visual Studio – The primary IDE used for developing and debugging the PixelLogic application. [Learn more about Visual Studio](https://visualstudio.microsoft.com/).
-- Node.js – The runtime environment utilized for building the application. [Node.js Official Site](https://nodejs.org/).
-- React – A JavaScript library for building user interfaces, which powers the web application. [React Documentation](https://reactjs.org/).
-- GitHub – The platform used for version control and collaboration on the PixelLogic project. [GitHub](https://github.com/).</p>
+- Visual Studio – The primary IDE used for developing and debugging the PixelLogic application. [Learn more about Visual Studio]
+
+(https://visualstudio.microsoft.com/).
+
+- Node.js – The runtime environment utilized for building the application. 
+[Node.js Official Site](https://nodejs.org/).
+- React – A JavaScript library for building user interfaces, which powers the web application. 
+[React Documentation](https://reactjs.org/).
+- GitHub – The platform used for version control and collaboration on the PixelLogic project. 
+[GitHub](https://github.com/).</p>
 <p
 Resources and Inspiration
 - We’re grateful for the inspiration and guidance from the open-source community, along with resources like 
