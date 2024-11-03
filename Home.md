@@ -28,7 +28,7 @@ Step 1: Clone the Repository
 2. Run the following command to clone the repository<br>
     bash
 
-Copy code git clone https://github.com/your-username/PixelLogic.git
+Copy code git clone https://github.com/fboudair.github.io/PixelLogic.git
 
 3. Navigate into the project directory<br>
     bash
@@ -52,9 +52,9 @@ npm install
 
 Copy code
 
-npm install --save [mobile dependency package name]
+npm install --save 
 
-Step 3: Environment Configuration (Optional)
+Step 3: Environment Configuration 
 
 1. Set up environment variables if required by creating a .env file in the root directory. Here’s an example template:
 
@@ -88,10 +88,70 @@ npm run ios       # For iOS devices
 3. Run
 
 # Contributing 🤝
-1. username cat 
-2. username cat
-3. username
+<p>Guidelines for Contributing to PixelLogic</p>
+<p>We’re excited that you’re interested in contributing to PixelLogic! Contributions are essential for continuous improvement, and your input helps make this project more robust and versatile. Here’s everything you need to get started.</p>
 
+1. How to Contribute
+
+<p>We welcome various forms of contributions, including:
+
+Bug Fixes: Identify and fix issues within the codebase.
+Feature Enhancements: Introduce new features or improve existing ones.
+Documentation: Improve readability, accuracy, or add missing documentation.
+Tests: Increase test coverage by adding unit or integration tests.</p>
+
+2. Getting Started
+
+<p>Before you start contributing, please follow these initial steps:
+
+    1. Fork the Repository:
+        Go to the PixelLogic GitHub repository and click Fork.
+
+    2. Clone the Forked Repository:
+
+In your terminal, run:
+git clone https://github.com/your-username/PixelLogic.git
+
+bash
+
+Copy code
+git clone https://github.com/fboudair.github.io//PixelLogic.git
+
+Navigate to the project directory:
+cd PixelLogic
+
+3. Code Style and Quality
+<p>To maintain consistency, please adhere to the following:
+
+Coding Standards: Follow 
+The project’s code style and naming conventions.
+Comments and Documentation: Document complex logic and use comments where necessary.
+Testing: Run the test suite before submitting to ensure new code does not break existing functionality.</p>
+
+4. Making a Pull Request
+    1. Commit Changes:
+After making changes, commit them with clear and concise messages:
+git add .
+git commit -m "Description of changes"
+
+    2. Push to Your Branch:
+Push the branch to your fork:
+git push origin feature-or-bugfix-description
+
+    3.Open a Pull Request
+Go to the PixelLogic repository on GitHub.
+Click New Pull Request and select your branch.
+Provide a descriptive title and summary of the changes.  
+
+5. Review Process
+<p> Your pull request will be reviewed by the maintainers.
+    Please be open to feedback, as there may be requests for modifications or improvements.
+    Once approved, your contribution will be merged into the main branch.</P>
+
+6. Code of Conduct
+<P>We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
+
+Thank you for your interest in improving PixelLogic! We appreciate all contributions and are here to help you with any questions.</p>
 
 # Credits 👥
 **Acknowledgments and Contributors to PixelLogic**
@@ -121,7 +181,7 @@ Resources and Inspiration
 PixelLogic would not be possible without the dedication of each contributor. Thank you for being a part of this journey!></p>
 
 # License📜 
-1. PixelLogic License InformatioN
+1. PixelLogic License Information
 <P>PixelLogic is licensed under the GNU General Public License v3.0 (GPL-3.0). This license allows users to run, study, share, and modify the software. Here are some key points regarding the GPL-3.0:</P>
 <P>Terms of the GNU General Public License v3.0
 Freedom to Use: You can use the software for any purpose.
