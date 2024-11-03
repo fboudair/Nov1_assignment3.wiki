@@ -237,4 +237,4 @@ Freedom to Study and Modify: You can study how the program works, and change it 
 Freedom to Distribute Copies: You can redistribute copies of the original program to help others.
 Freedom to Distribute Modified Versions: You can distribute copies of your modified versions to others. By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.</P>
 
-2. Read more [**here**]{https://www.gnu.org/licenses/licenses.html}
+2. Read more https://www.gnu.org/licenses/licenses.html
