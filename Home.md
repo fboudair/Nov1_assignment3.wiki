@@ -28,7 +28,7 @@ Step 1: Clone the Repository
 2. Run the following command to clone the repository<br>
     bash
 
-Copy code git clone https://github.com/username/PixelLogic.git
+Copy code git clone https://github.com/fboudair.github.io/wiki/PixelLogic.git
 
 3. Navigate into the project directory<br>
     bash
@@ -83,14 +83,123 @@ npm run ios       # For iOS devices
   You’re all set! For more detailed setup instructions, visit the Usage section.  
 
 # Usage
-1. Download<br>
-2. Install<br>
-3. Run
+Using PixelLogic: A Quick Guide to Getting Started
+
+After setting up PixelLogic, you’re ready to dive into the core functionality and features. This section covers basic usage instructions for both web and mobile environments.
+
+1. Running PixelLogic
+For Web Development
+Start the Development Server:
+In your terminal, navigate to the project directory and run:
+bash
+Copy code
+npm start
+This command starts a local development server. By default, it should be accessible at http://localhost:3000.
+Open in Browser:
+Open your web browser and go to http://localhost:3000.
+You should see the PixelLogic homepage, where you can interact with the app’s features.
+For Mobile Development
+Run on Emulator or Physical Device:
+Android: Connect an Android device or start an emulator, then run:
+bash
+Copy code
+npm run android
+iOS (on Mac): Start an iOS simulator or connect an iPhone, then run:
+bash
+Copy code
+npm run ios
+View the App:
+Once the app builds, it will launch on the device or emulator, ready for testing and interaction.
+2. Key Features
+Explore the main features of PixelLogic as follows:
+
+Feature 1: Brief description of the feature and how to access or use it.
+Feature 2: Overview of this feature’s purpose and usage.
+3. Basic Commands
+Here are some essential commands for working with PixelLogic:
+
+Build the Project:
+
+bash
+Copy code
+npm run build
+Creates an optimized build for deployment.
+
+Run Tests:
+
+bash
+Copy code
+npm test
+Runs the test suite to ensure everything is working as expected.
+
+4. Troubleshooting
+Common issues and solutions:
+
+Server not starting: Ensure all dependencies are installed and there are no errors in the terminal. Try running npm install again.
+Mobile device not detected: Verify that your device is connected and recognized, and that developer mode is enabled.
+For more in-depth documentation on each feature, refer to the specific feature pages in the wiki.
 
 # Contributing 🤝
-1. Download<br>
-2. Install<br>
-3. Run
+Guidelines for Contributing to PixelLogic
+
+We’re excited that you’re interested in contributing to PixelLogic! Contributions are essential for continuous improvement, and your input helps make this project more robust and versatile. Here’s everything you need to get started.
+
+1. How to Contribute
+We welcome various forms of contributions, including:
+
+Bug Fixes: Identify and fix issues within the codebase.
+Feature Enhancements: Introduce new features or improve existing ones.
+Documentation: Improve readability, accuracy, or add missing documentation.
+Tests: Increase test coverage by adding unit or integration tests.
+2. Getting Started
+Before you start contributing, please follow these initial steps:
+
+Fork the Repository:
+Go to the PixelLogic GitHub repository and click Fork.
+Clone the Forked Repository:
+In your terminal, run:
+bash
+Copy code
+git clone https://github.com/fboudair.github.io/wiki/PixelLogic.git
+Navigate to the project directory:
+bash
+Copy code
+cd PixelLogic
+Create a New Branch:
+Branches help organize changes; create one for each contribution:
+bash
+Copy code
+git checkout -b feature-or-bugfix-description
+3. Code Style and Quality
+To maintain consistency, please adhere to the following:
+
+Coding Standards: Follow the project’s code style and naming conventions.
+Comments and Documentation: Document complex logic and use comments where necessary.
+Testing: Run the test suite before submitting to ensure new code does not break existing functionality.
+4. Making a Pull Request
+Commit Changes:
+After making changes, commit them with clear and concise messages:
+bash
+Copy code
+git add .
+git commit -m "Description of changes"
+Push to Your Branch:
+Push the branch to your fork:
+bash
+Copy code
+git push origin feature-or-bugfix-description
+Open a Pull Request:
+Go to the PixelLogic repository on GitHub.
+Click New Pull Request and select your branch.
+Provide a descriptive title and summary of the changes.
+5. Review Process
+Your pull request will be reviewed by the maintainers.
+Please be open to feedback, as there may be requests for modifications or improvements.
+Once approved, your contribution will be merged into the main branch.
+6. Code of Conduct
+We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
+
+Thank you for your interest in improving PixelLogic! We appreciate all contributions and are here to help you with any questions.
 
 # Credits 👥
 **Acknowledgments and Contributors to PixelLogic**
