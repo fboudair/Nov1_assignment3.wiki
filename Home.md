@@ -102,7 +102,7 @@ Tests: Increase test coverage by adding unit or integration tests.</p>
 
 2. Getting Started
 
-<p>Before you start contributing, please follow these initial steps:
+<>Before you start contributing, please follow these initial steps:
 
     1. Fork the Repository:
         Go to the PixelLogic GitHub repository and click Fork.
@@ -111,21 +111,13 @@ Tests: Increase test coverage by adding unit or integration tests.</p>
 
 In your terminal, run:
 
-bash
-
-Copy code
-
-
-Navigate to the project directory:
-cd PixelLogic
-
 3. Code Style and Quality
-<p>To maintain consistency, please adhere to the following:
+To maintain consistency, please adhere to the following:
 
 Coding Standards: Follow 
 The project’s code style and naming conventions.
 Comments and Documentation: Document complex logic and use comments where necessary.
-Testing: Run the test suite before submitting to ensure new code does not break existing functionality.</p>
+Testing: Run the test suite before submitting to ensure new code does not break existing functionality.
 
 4. Making a Pull Request
     1. Commit Changes:
@@ -143,14 +135,14 @@ Click New Pull Request and select your branch.
 Provide a descriptive title and summary of the changes.  
 
 5. Review Process
-<p> Your pull request will be reviewed by the maintainers.
+    Your pull request will be reviewed by the maintainers.
     Please be open to feedback, as there may be requests for modifications or improvements.
-    Once approved, your contribution will be merged into the main branch.</P>
+    Once approved, your contribution will be merged into the main branch.
 
 6. Code of Conduct
-<P>We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
+We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
 
-Thank you for your interest in improving PixelLogic! We appreciate all contributions and are here to help you with any questions.</p>
+Thank you for your interest in improving PixelLogic! We appreciate all contributions and are here to help you with any questions.
 
 # Credits 👥
 **Acknowledgments and Contributors to PixelLogic**
