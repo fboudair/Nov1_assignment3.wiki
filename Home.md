@@ -27,11 +27,14 @@ Step 1: Clone the Repository
 1. Open your terminal or command prompt.
 2. Run the following command to clone the repository<br>
     bash
-Copy code
-git clone https://github.com/your-username/PixelLogic.git
+
+Copy code git clone https://github.com/your-username/PixelLogic.git
+
 3. Navigate into the project directory<br>
     bash
+
 Copy code
+
 cd PixelLogic
 Step 2: Install Dependencies
 1. Install the required packages by running:
