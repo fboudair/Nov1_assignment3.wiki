@@ -28,7 +28,7 @@ Step 1: Clone the Repository
 2. Run the following command to clone the repository<br>
     bash
 
-Copy code git clone https://github.com/PixelLogic.git
+Copy code git clone https://github.com/username/PixelLogic.git
 
 3. Navigate into the project directory<br>
     bash
