@@ -162,17 +162,24 @@ Before you start contributing, please follow these initial steps:
 Fork the Repository:
 Go to the PixelLogic GitHub repository and click Fork.
 Clone the Forked Repository:
-In your terminal, run:
+In your terminal, 
+run:
+
 bash
+
 Copy code
 git clone https://github.com/fboudair/Nov1_assignment3.wiki.git/PixelLogic.git
 Navigate to the project directory:
+
 bash
+
 Copy code
 cd PixelLogic
 Create a New Branch:
 Branches help organize changes; create one for each contribution:
+
 bash
+
 Copy code
 git checkout -b feature-or-bugfix-description
 3. Code Style and Quality
@@ -181,26 +188,33 @@ To maintain consistency, please adhere to the following:
 Coding Standards: Follow the project’s code style and naming conventions.
 Comments and Documentation: Document complex logic and use comments where necessary.
 Testing: Run the test suite before submitting to ensure new code does not break existing functionality.
+
 4. Making a Pull Request
 Commit Changes:
 After making changes, commit them with clear and concise messages:
+
 bash
+
 Copy code
 git add .
 git commit -m "Description of changes"
 Push to Your Branch:
 Push the branch to your fork:
+
 bash
+
 Copy code
 git push origin feature-or-bugfix-description
 Open a Pull Request:
 Go to the PixelLogic repository on GitHub.
 Click New Pull Request and select your branch.
 Provide a descriptive title and summary of the changes.
+
 5. Review Process
 Your pull request will be reviewed by the maintainers.
 Please be open to feedback, as there may be requests for modifications or improvements.
 Once approved, your contribution will be merged into the main branch.
+
 6. Code of Conduct
 We expect contributors to abide by our Code of Conduct to ensure a respectful and productive environment.
 
