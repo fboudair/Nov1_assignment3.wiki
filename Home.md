@@ -97,9 +97,13 @@ In your terminal, navigate to the project directory and run:
 
 Copy code
 npm start
-This command starts a local development server. By default, it should be accessible at http://localhost:3000.
+This command starts a local development server. By default, 
+it should be accessible at
+http://localhost:3000.
 Open in Browser:
-Open your web browser and go to http://localhost:3000.
+
+Open your web browser and go to 
+http://localhost:3000.
 You should see the PixelLogic homepage, where you can interact with the app’s features.
 For Mobile Development
 Run on Emulator or Physical Device:
